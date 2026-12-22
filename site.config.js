@@ -1,0 +1,147 @@
+/**
+ * صفحة أعمال د. علاء علي — portfolio hub
+ * كل حاجة في الملف ده: الاسم، الرقم، وقايمة النماذج (لكل نموذج: صورة، عنوان، سطر، لينك).
+ */
+export default {
+  siteKey: 'hub',
+  domain: 'https://dr-alaa-portfolio.pages.dev',
+  monogram: 'أ',
+  brand: { ar: 'د. علاء علي', en: 'Dr Alaa Ali' },
+  brandSub: { ar: 'مواقع ومنصات جاهزة في ٢٤ ساعة', en: 'Websites and platforms, ready in 24 hours' },
+  ogImage: '/assets/og.png',
+  ogAlt: { ar: 'د. علاء علي — مواقع جاهزة في ٢٤ ساعة', en: 'Dr Alaa Ali — ready websites in 24 hours' },
+  demoNotice: { ar: 'كل النماذج هنا شغل حقيقي تقدر تفتحه وتجربه', en: 'Every demo here is real work you can open and try' },
+  phone: '+201032931800',
+  phoneDisplay: '0103 293 1800',
+  whatsapp: '201032931800',
+  email: 'alaanour3293@gmail.com',
+  address: { ar: 'كفر الشيخ، مصر', en: 'Kafr El Sheikh, Egypt' },
+  hoursShort: { ar: 'الرد على واتساب من ١٠ص لـ١٠م', en: 'WhatsApp replies 10am-10pm' },
+  currency: { ar: 'ج.م', en: 'EGP' },
+  theme: {
+    brand: '#0f6b5c', brandDark: '#0a4d42', brandSoft: '#e7f3f0', accent: '#e8b04b',
+    ink: '#101a17', inkSoft: '#5a6f6a', bg: '#ffffff', surface: '#f5f8f7', line: '#e2eae7',
+    radius: '18px', font: "'Cairo', system-ui, sans-serif", fontLatin: "'Inter', system-ui, sans-serif",
+  },
+  nav: [
+    { key: 'work', pathAr: '/#work', pathEn: '/en/#work', label: { ar: 'النماذج', en: 'Work' } },
+    { key: 'what', pathAr: '/#what', pathEn: '/en/#what', label: { ar: 'اللي بياخده العميل', en: 'What you get' } },
+    { key: 'how', pathAr: '/#how', pathEn: '/en/#how', label: { ar: 'طريقة الشغل', en: 'How it works' } },
+  ],
+  mobileBarPathAr: '/#work',
+  mobileBarPathEn: '/en/#work',
+  labels: {
+    quickLinks: { ar: 'روابط', en: 'Links' },
+    contact: { ar: 'تواصل', en: 'Contact' },
+    whatsapp: { ar: 'واتساب', en: 'WhatsApp' },
+    call: { ar: 'اتصال', en: 'Call' },
+    menu: { ar: 'النماذج', en: 'Work' },
+  },
+  ctaWhatsApp: { ar: 'اطلب نسختك على واتساب', en: 'Order your version' },
+  waMessages: {
+    header: { ar: 'السلام عليكم دكتور علاء، شفت النماذج وعايز نسخة باسمي.', en: 'Hello Dr Alaa, I saw the demos and want a version under my name.' },
+  },
+  footerAbout: {
+    ar: 'ببني مواقع ومنصات كاملة: صفحات، عربي وإنجليزي، طلب على واتساب، وتهيئة لمحركات البحث. التسليم ٢٤ ساعة، والكود بيتسلم بعد مراجعة كاملة.',
+    en: 'I build complete websites and platforms: real pages, Arabic and English, WhatsApp ordering and search setup. Delivered in 24 hours, with the code reviewed before handover.',
+  },
+  footerNote: { ar: 'الأسعار والصور في النماذج للعرض، وبتتغير في النسخة النهائية ببياناتك', en: 'Prices and photos in the demos are placeholders and change to your data in the final version' },
+  products: [
+    {
+      key: 'store',
+      tag: { ar: 'متجر إلكتروني', en: 'Online store' },
+      title: { ar: 'متجر الواحة', en: 'Al Waha Store' },
+      line: {
+        ar: 'منتجات وأقسام وصفحة لكل منتج، سلة، وإتمام طلب بيتبعت على واتساب برسالة جاهزة.',
+        en: 'Products, categories, a page per product, a cart, and a checkout that sends a ready order to WhatsApp.',
+      },
+      meta: { ar: '١٨ صفحة لكل لغة · سلة ودفع عند الاستلام', en: '18 pages per language · cart and cash on delivery' },
+      url: 'https://waha-store-demo.pages.dev',
+      shot: 'store.png',
+    },
+    {
+      key: 'restaurant',
+      tag: { ar: 'مطعم', en: 'Restaurant' },
+      title: { ar: 'مطعم النخيل', en: 'Al Nakheel Restaurant' },
+      line: {
+        ar: 'منيو بالأسعار والصور، توصيل واستلام، وطلب أونلاين بيتبعت على واتساب بالمبلغ.',
+        en: 'A menu with prices and photos, delivery and pickup, and online ordering sent to WhatsApp with the total.',
+      },
+      meta: { ar: '٩ صفحات لكل لغة · منيو وخريطة ومواعيد', en: '9 pages per language · menu, map and hours' },
+      url: 'https://nakheel-restaurant-demo.pages.dev',
+      shot: 'restaurant.png',
+    },
+    {
+      key: 'estate',
+      tag: { ar: 'عقارات', en: 'Real estate' },
+      title: { ar: 'مكتب الديار العقاري', en: 'Al Diyar Real Estate' },
+      line: {
+        ar: 'وحدات بصور ومساحة وسعر، فلتر للبحث، وصفحة لكل وحدة فيها استفسار على واتساب.',
+        en: 'Listings with photos, area and price, search filters, and a page per property with a WhatsApp enquiry.',
+      },
+      meta: { ar: '١٠ صفحات لكل لغة · فلتر ومعرض صور', en: '10 pages per language · filters and galleries' },
+      url: 'https://diyar-realestate-demo.pages.dev',
+      shot: 'estate.png',
+    },
+    {
+      key: 'cars',
+      tag: { ar: 'معرض سيارات', en: 'Car showroom' },
+      title: { ar: 'معرض الطريق للسيارات', en: 'Al Tareeq Motors' },
+      line: {
+        ar: 'جديد ومستعمل في مكان واحد، فلتر للحالة، صفحة لكل عربية، وخدمة استيراد بالطلب على واتساب.',
+        en: 'New and used in one place, a condition filter, a page per car, and an import-to-order service on WhatsApp.',
+      },
+      meta: { ar: '١٣ صفحة لكل لغة · فلتر واستيراد بالطلب', en: '13 pages per language · filters and import orders' },
+      url: 'https://tareeq-motors-demo.pages.dev',
+      shot: 'cars.png',
+    },
+    {
+      key: 'gym',
+      tag: { ar: 'جيم ولياقة', en: 'Gym and fitness' },
+      title: { ar: 'جيم نبض', en: 'Nabd Fitness' },
+      line: {
+        ar: 'حصص أسبوعية وجدول واضح، مدربين، ٣ اشتراكات بأسعارها، وحجز حصة تجريبية على واتساب.',
+        en: 'A weekly class schedule, coaches, three membership plans with prices, and trial booking on WhatsApp.',
+      },
+      meta: { ar: '٩ صفحات لكل لغة · جدول حصص واشتراكات', en: '9 pages per language · schedule and membership' },
+      url: 'https://nabd-gym-demo.pages.dev',
+      shot: 'gym.png',
+    },
+    {
+      key: 'personal',
+      tag: { ar: 'موقع شخصي', en: 'Personal site' },
+      title: { ar: 'موقعي الشخصي', en: 'My own site' },
+      line: {
+        ar: 'السيرة الذاتية والأعمال كلها في لينك واحد بدل ملف PDF، بزر واتساب وزر تحميل السيرة.',
+        en: 'My CV and work in one link instead of a PDF, with a WhatsApp button and a CV download.',
+      },
+      meta: { ar: '٣ صفحات لكل لغة · سيرة وأعمال', en: '3 pages per language · CV and work' },
+      url: 'https://dr-alaa-ali.pages.dev',
+      shot: 'personal.png',
+    },
+    {
+      key: 'clinic',
+      tag: { ar: 'عيادة', en: 'Clinic' },
+      title: { ar: 'عيادة جلدية', en: 'Dermatology clinic' },
+      line: {
+        ar: 'صفحة لكل خدمة، حالات قبل وبعد، حجز على واتساب وزر اتصال، ومواعيد وخريطة.',
+        en: 'A page per service, before-and-after cases, WhatsApp booking and click-to-call, hours and a map.',
+      },
+      meta: { ar: '١٦ صفحة · حجز على واتساب', en: '16 pages · WhatsApp booking' },
+      url: 'https://ehab-clinic-demo.pages.dev',
+      shot: 'clinic.png',
+    },
+    {
+      key: 'kit',
+      tag: { ar: 'منصة تعليمية', en: 'Course platform' },
+      title: { ar: 'أكاديمية المسار', en: 'Al Masar Academy' },
+      line: {
+        ar: 'كورسات ومحاضرات فيديو، دخول طالب وأدمن، وتفعيل الكورس بعد الدفع بفودافون كاش.',
+        en: 'Courses and video lectures, student and admin logins, and course activation after a Vodafone Cash payment.',
+      },
+      meta: { ar: 'منصة كاملة · طالب + لوحة تحكم', en: 'Full platform · student + admin' },
+      url: 'https://platform-kit-demo.pages.dev',
+      shot: 'kit.png',
+    },
+  ],
+};
