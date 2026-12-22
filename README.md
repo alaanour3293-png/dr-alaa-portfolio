@@ -1,17 +1,18 @@
 <div dir="rtl">
 
-# صفحة الأعمال — صفحة بتعرض النماذج الجاهزة كلها في مكان واحد
+# مَدار — صفحة الأعمال: عشرة منتجات حية في مكان واحد
 
-**النموذج المباشر:** https://dr-alaa-portfolio.pages.dev
+**النسخة المباشرة:** https://dr-alaa-portfolio.pages.dev
 
-صفحة الأعمال: كل نموذج بصورة من الموبايل وسطر واحد ولينك مباشر، والعدد بيتقرأ من قايمة النماذج نفسها فمش بيغلط.
+صفحة أعمال استوديو مَدار: كل منتج حي بصورة من الموبايل وسطر واحد ولينك بيفتحه، والعدد بيتقرأ من قايمة المنتجات نفسها فمش بيغلط.
 
 ## إيه اللي جواه
 
-- كل النماذج من مصفوفة واحدة في `site.config.js`، والعدد محسوب منها.
-- صورة موبايل لكل نموذج، وسطر واحد، ولينك بيفتح النموذج.
-- نسخة عربي ونسخة إنجليزي، مع واتساب جاهز للطلب.
-- تهيئة كاملة: عنوان ووصف وOpen Graph وخريطة موقع.
+- عشرة منتجات حية كلها من مصفوفة واحدة في `site.config.js`، والعدد محسوب من المصفوفة.
+- صورة موبايل لكل منتج، وسطر واحد، ولينك بيفتح المنتج نفسه.
+- قسم «اللي بنعمله» وطريقة الشغل والباقات، وكل سعر مكتوب قبل ما تبدأ.
+- نسخة عربي ونسخة إنجليزي بتبديل، وطلب على واتساب برسالة جاهزة.
+- تهيئة كاملة: عنوان ووصف لكل صفحة، وOpen Graph، وخريطة موقع.
 
 ## فكرة الملف الواحد
 
@@ -35,7 +36,7 @@ npx wrangler pages deploy dist --project-name dr-alaa-portfolio
 
 ## صورة
 
-![صفحة الأعمال على الموبايل](preview.png)
+![صفحة أعمال مَدار على الموبايل](preview.png)
 
 </div>
 
@@ -43,18 +44,19 @@ npx wrangler pages deploy dist --project-name dr-alaa-portfolio
 
 ## English
 
-# Portfolio hub — One page showing every ready demo in one place
+# Madar — the work page: ten live products in one place
 
-**Live demo:** https://dr-alaa-portfolio.pages.dev
+**Live:** https://dr-alaa-portfolio.pages.dev
 
-The work page: every demo with a phone screenshot, one line and a direct link, with the count read from the product list itself so it cannot be wrong.
+The Madar studio work page: every live product with a phone screenshot, one line and a link that opens it, with the count read from the product array itself so it cannot be wrong.
 
 ### What is in it
 
-- Every demo comes from one array in `site.config.js`, and the count is derived from it.
-- A phone screenshot per demo, one line, and a link that opens it.
-- Arabic and English versions, with a ready WhatsApp order button.
-- Full setup: title, description, Open Graph and a sitemap.
+- Ten live products, all from one array in `site.config.js`, with the count derived from it.
+- A phone screenshot per product, one line, and a link that opens the product itself.
+- A "what we do" section, how we work, and the packages with every price written down before you start.
+- Arabic and English versions with a switch, and a ready WhatsApp order message.
+- Full setup: a title and description per page, Open Graph, and a sitemap.
 
 ### The one-config-file idea
 
@@ -78,7 +80,7 @@ npx wrangler pages deploy dist --project-name dr-alaa-portfolio
 
 ### Preview
 
-![Portfolio hub on a phone](preview.png)
+![The Madar work page on a phone](preview.png)
 
 ---
 

@@ -55,8 +55,7 @@ export function themeCSS(cfg) {
 }
 
 export function favicon(cfg) {
-  const letter = cfg.monogram;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="${cfg.theme.brand}"/><text x="32" y="43" text-anchor="middle" font-family="Cairo,system-ui,sans-serif" font-size="34" font-weight="700" fill="#fff">${letter}</text></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><rect width="64" height="64" rx="14" fill="#0A0D12"/><g fill="none" stroke="#E4B45C" stroke-width="7" stroke-linecap="round"><circle cx="31" cy="27" r="14"/><path d="M45 34v13"/></g></svg>`;
 }
 
 export function pagePath(page, lang) {
@@ -115,7 +114,7 @@ ${page.jsonld ? `<script type="application/ld+json">${JSON.stringify(page.jsonld
 }
 
 export function brandMark(cfg) {
-  return `<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40"><rect width="40" height="40" rx="11" fill="currentColor"/><text x="20" y="27" text-anchor="middle" font-family="Cairo,system-ui,sans-serif" font-size="21" font-weight="700" fill="#fff">${cfg.monogram}</text></svg></span>`;
+  return `<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"><circle cx="30" cy="26" r="16"/><path d="M46 34v14"/></svg></span>`;
 }
 
 export function header(cfg, lang, activeKey, switchHref) {
