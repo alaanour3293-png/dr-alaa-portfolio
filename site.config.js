@@ -24,6 +24,7 @@ export default {
   },
   nav: [
     { key: 'work', pathAr: '/#work', pathEn: '/en/#work', label: { ar: 'الأعمال', en: 'Work' } },
+    { key: 'ai', pathAr: '/#ai', pathEn: '/en/#ai', label: { ar: 'أدوات AI', en: 'AI tools' } },
     { key: 'capabilities', pathAr: '/#capabilities', pathEn: '/en/#capabilities', label: { ar: 'اللي بنعمله', en: 'What we do' } },
     { key: 'packages', pathAr: '/#packages', pathEn: '/en/#packages', label: { ar: 'الباقات', en: 'Packages' } },
     { key: 'contact', pathAr: '/#contact', pathEn: '/en/#contact', label: { ar: 'تواصل', en: 'Contact' } },
@@ -64,6 +65,22 @@ export default {
     ar: 'كل واحد من دول منتج حي — افتحه من موبايلك وجرّبه. نفس الجودة دي هي اللي بتستلمها، مش صورة.',
     en: 'Each of these is a live product — open it on your phone and try it. This is the quality you receive, not a picture of it.',
   },
+  aiLead: {
+    ar: 'أدوات ذكاء اصطناعي وأتمتة شغالة فعلًا: كل واحدة صفحة تفتحها وتدوس فيها بنفسك، مش صورة ولا فيديو. جرّبها ببيانات تجريبية، وبعد كده نبنيها على بيانات نشاطك.',
+    en: 'AI and automation tools that actually run: each one is a page you open and use yourself, not a picture or a video. Try them on sample data, then we build yours on your own.',
+  },
+  aiIndex: { ar: 'افتح كل الديمو في صفحة واحدة', en: 'Open every demo on one page' },
+  aiIndexUrl: 'https://madar-ai-demos.pages.dev',
+  ai: [
+    { t: { ar: 'وكيل واتساب', en: 'WhatsApp agent' }, p: { ar: 'يرد ويحجز ويذكّر عملاءك على واتساب بالعربي.', en: 'Replies, books and reminds your customers on WhatsApp, in Arabic.' }, url: 'https://madar-whatsapp-agent.pages.dev' },
+    { t: { ar: 'قارئ الفواتير والعقود', en: 'Invoice and contract reader' }, p: { ar: 'مستند يدخل، وجدول بنود وضريبة وإجمالي يطلع — مع تنبيه لو مش متطابق.', en: 'A document in, a line-item table with VAT and total out, flagged when it does not add up.' }, url: 'https://madar-ai-demos.pages.dev/invoice' },
+    { t: { ar: 'فرز رسائل العملاء', en: 'Customer message triage' }, p: { ar: 'الرسايل تتفرز عاجل والنهاردة وعادي، ورد مقترح لكل واحدة.', en: 'Messages sorted by urgency with a suggested reply for each.' }, url: 'https://madar-ai-demos.pages.dev/triage' },
+    { t: { ar: 'مولّد الردود بالعربي', en: 'Arabic reply writer' }, p: { ar: 'تختار الموقف والنبرة، وتطلع رسالة جاهزة بصوت نشاطك.', en: 'Pick a situation and a tone, get a ready message in your business voice.' }, url: 'https://madar-ai-demos.pages.dev/replies' },
+    { t: { ar: 'المخزون وأوامر الشراء', en: 'Inventory and purchase orders' }, p: { ar: 'النقص في المخزون يتحول لأمر شراء مقسّم على الموردين.', en: 'Stock shortages turn into a purchase order split by supplier.' }, url: 'https://madar-ai-demos.pages.dev/inventory' },
+    { t: { ar: 'متابعة العملاء', en: 'Customer follow-up' }, p: { ar: 'كل عميل في مرحلة، والنظام بيكتب المتابعة الجاية والخطوة اللي بعدها.', en: 'Every lead has a stage, and the system writes the next follow-up and action.' }, url: 'https://madar-ai-demos.pages.dev/pipeline' },
+    { t: { ar: 'استخراج بيانات من مستندات', en: 'Bulk document extraction' }, p: { ar: 'عشرات المستندات العربية تدخل، وجدول واحد موحّد يطلع.', en: 'Dozens of Arabic documents in, one consolidated table out.' }, url: 'https://madar-ai-demos.pages.dev/batch' },
+    { t: { ar: 'لوحة إدارة بالأرقام', en: 'Management dashboard' }, p: { ar: 'مبيعات وتكاليف وهامش ونمو — كل رقم محسوب من البيانات.', en: 'Sales, costs, margin and growth, every number computed from the data.' }, url: 'https://madar-ai-demos.pages.dev/dashboard' },
+  ],
   capabilitiesLead: {
     ar: 'الشغل كله بيخرج من نفس النظام: ملف إعداد واحد لكل مشروع، ومحرك واحد بيبني الصفحات والبحث واللغتين.',
     en: 'Everything comes out of the same system: one config file per project, and one engine that builds the pages, the search setup and both languages.',

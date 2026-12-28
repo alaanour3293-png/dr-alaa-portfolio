@@ -55,6 +55,30 @@ function workBody(lang) {
 </section>`;
 }
 
+function aiBody(lang) {
+  const cards = cfg.ai.map((a) => `<a class="ai-card reveal" href="${a.url}" target="_blank" rel="noopener">
+    <h3>${esc(t(a.t, lang))}</h3>
+    <p>${esc(t(a.p, lang))}</p>
+    <span class="ai-go">${esc(t(U.open, lang))} ↗</span>
+  </a>`).join('');
+  return `<style>
+.ai-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
+.ai-card{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:linear-gradient(180deg,rgba(228,180,92,.05),transparent);text-decoration:none;color:inherit;transition:.18s}
+.ai-card:hover{border-color:rgba(228,180,92,.45);transform:translateY(-2px)}
+.ai-card h3{margin:0;font-size:1rem}
+.ai-card p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.7;flex:1}
+.ai-go{color:var(--brand);font-weight:800;font-size:.82rem}
+@media(max-width:900px){.ai-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ai-grid{grid-template-columns:1fr}}
+</style>
+<section class="section" id="ai">
+  <div class="container">
+    <div class="section-head"><div><h2>${esc(t({ ar: 'أدوات ذكاء اصطناعي وأتمتة', en: 'AI and automation tools' }, lang))}</h2><p>${esc(t(cfg.aiLead, lang))}</p></div><a class="btn btn-ghost btn-sm" href="${cfg.aiIndexUrl}" target="_blank" rel="noopener">${esc(t(cfg.aiIndex, lang))} ↗</a></div>
+    <div class="ai-grid">${cards}</div>
+  </div>
+</section>`;
+}
+
 function capabilitiesBody(lang) {
   const cards = cfg.capabilities.map((c, i) => `<article class="cap reveal">
     <i>0${i + 1}</i>
@@ -159,7 +183,7 @@ function channelsBody(lang) {
 }
 
 function homeBody(lang) {
-  return heroBody(lang) + workBody(lang) + capabilitiesBody(lang) + processBody(lang) + packagesBody(lang) + channelsBody(lang) + contactBody(lang);
+  return heroBody(lang) + workBody(lang) + aiBody(lang) + capabilitiesBody(lang) + processBody(lang) + packagesBody(lang) + channelsBody(lang) + contactBody(lang);
 }
 
 const pages = [
