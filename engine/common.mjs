@@ -62,6 +62,41 @@ export function pagePath(page, lang) {
   return lang === 'ar' ? page.pathAr : page.pathEn;
 }
 
+export function siteJsonLd(cfg) {
+  const d = cfg.domain;
+  const sameAs = (cfg.channels || []).filter((c) => ['LinkedIn', 'GitHub'].includes(c.name)).map((c) => c.url);
+  const data = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': d + '/#org',
+        name: t(cfg.brand, 'en'),
+        alternateName: [t(cfg.brand, 'ar'), 'Madar'],
+        url: d + '/',
+        logo: d + cfg.ogImage,
+        image: d + cfg.ogImage,
+        email: cfg.email,
+        telephone: cfg.phone,
+        founder: { '@type': 'Person', name: t(cfg.founder?.name || { en: 'Dr Alaa Ali' }, 'en') },
+        address: { '@type': 'PostalAddress', addressLocality: 'Kafr El-Sheikh', addressCountry: 'EG' },
+        areaServed: ['EG', 'SA', 'AE', 'KW', 'QA', 'GB', 'US'],
+        knowsLanguage: ['ar', 'en'],
+        sameAs,
+      },
+      {
+        '@type': 'WebSite',
+        '@id': d + '/#site',
+        url: d + '/',
+        name: t(cfg.brand, 'en'),
+        inLanguage: ['ar', 'en'],
+        publisher: { '@id': d + '/#org' },
+      },
+    ],
+  };
+  return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;
+}
+
 export function head(cfg, lang, page) {
   const dir = lang === 'ar' ? 'rtl' : 'ltr';
   const url = cfg.domain + pagePath(page, lang);
@@ -81,6 +116,8 @@ export function head(cfg, lang, page) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
+${cfg.verifyGoogle ? `<meta name="google-site-verification" content="${esc(cfg.verifyGoogle)}">` : ''}
+${siteJsonLd(cfg)}
 <link rel="canonical" href="${esc(url)}">
 <link rel="alternate" hreflang="ar" href="${esc(altAr)}">
 <link rel="alternate" hreflang="en" href="${esc(altEn)}">
