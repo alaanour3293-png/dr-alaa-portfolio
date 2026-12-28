@@ -1,15 +1,16 @@
 /**
- * مَدار — استوديو تقنية. كل حاجة في الملف ده: الاسم، الأرقام، الأعمال، الباقات.
+ * مَدار ستوديو — كل حاجة في الملف ده: الاسم، الأرقام، الأعمال، الباقات.
  */
 export default {
   siteKey: 'madar',
+  verifyGoogle: 'tC5t3gzID1LRPWnGVwMUtxapST3fPfWPoroN-dp23FQ',
   domain: 'https://dr-alaa-portfolio.pages.dev',
   monogram: 'م',
-  brand: { ar: 'مَدار', en: 'Madar' },
-  brandSub: { ar: 'استوديو تقنية', en: 'Technology studio' },
+  brand: { ar: 'مَدار ستوديو', en: 'Madar Studio' },
+  brandSub: { ar: 'مواقع ومنصات', en: 'Websites and platforms' },
   ogImage: '/assets/og.png',
-  ogAlt: { ar: 'مَدار — استوديو تقنية: موقعك جاهز في ٢٤ ساعة من نموذج جاهز', en: 'Madar — a technology studio: your site ready in 24 hours from a ready demo' },
-  demoNotice: { ar: 'مَدار · كل مشروع هنا حي ومفتوح للتجربة', en: 'Madar · every project here is live and open to try' },
+  ogAlt: { ar: 'مَدار ستوديو — موقعك جاهز في ٢٤ ساعة من نموذج جاهز', en: 'Madar Studio — your site ready in 24 hours from a ready demo' },
+  demoNotice: { ar: 'مَدار ستوديو · كل مشروع هنا حي ومفتوح للتجربة', en: 'Madar Studio · every project here is live and open to try' },
   phone: '+201032931800',
   phoneDisplay: '0103 293 1800',
   whatsapp: '201032931800',
@@ -40,16 +41,16 @@ export default {
   },
   ctaWhatsApp: { ar: 'اطلب نسختك على واتساب', en: 'Order your version on WhatsApp' },
   waMessages: {
-    header: { ar: 'السلام عليكم، عايز أعرف أكتر عن شغل مَدار وأطلب نسخة باسمي.', en: 'Hello, I would like to know more about Madar and order a version under my name.' },
+    header: { ar: 'السلام عليكم، عايز أعرف أكتر عن شغل مَدار ستوديو وأطلب نسخة باسمي.', en: 'Hello, I would like to know more about Madar Studio and order a version under my name.' },
   },
   seo: {
-    title: { ar: 'مَدار — أعمالنا: نماذج حية', en: 'Madar — our work: live demos' },
+    title: { ar: 'مَدار ستوديو — أعمالنا: نماذج حية', en: 'Madar Studio — our work: live demos' },
     desc: {
-      ar: 'أعمال مَدار: نماذج حية في ست قطاعات، كل واحد بلغتين وبطلب على واتساب. افتح أي واحد وجرّبه من موبايلك.',
-      en: 'Madar\'s work: live demos across six verticals, each in two languages with WhatsApp ordering. Open any of them and try it on your phone.',
+      ar: 'أعمال مَدار ستوديو: نماذج حية في ست قطاعات، كل واحد بلغتين وبطلب على واتساب. افتح أي واحد وجرّبه من موبايلك.',
+      en: 'Madar Studio\'s work: live demos across six verticals, each in two languages with WhatsApp ordering. Open any of them and try it on your phone.',
     },
   },
-  kicker: { ar: 'استوديو تقنية · مصر', en: 'Technology studio · Egypt' },
+  kicker: { ar: 'مَدار ستوديو · مصر', en: 'Madar Studio · Egypt' },
   headline: { a: { ar: 'مواقع ومنصات جاهزة،', en: 'Websites and platforms,' }, b: { ar: 'بجودة استوديو.', en: 'built to a studio standard.' } },
   intro: {
     ar: 'بنبني منتج رقمي كامل: صفحات حقيقية، عربي وإنجليزي، طلب على واتساب، وتهيئة لمحركات البحث. تختار النموذج، بنبني نسختك باسمك على دومينك. الموقع من نموذج جاهز بيتسلم في ٢٤ ساعة، والمنصة أو نظام الحجز بموعد مكتوب في العرض.',
@@ -121,8 +122,8 @@ export default {
     {
       slug: 'site',
       name: { ar: 'موقع كامل', en: 'Full site' },
-      price: 350,
-      priceLabel: { ar: '٣٥٠ دولار', en: '$350' },
+      price: 500,
+      priceLabel: { ar: '٥٠٠ دولار', en: '$500' },
       line: { ar: 'من ٥ لـ٨ صفحات، صفحة لكل خدمة أو منتج، بلغتين.', en: 'Five to eight pages, a page per service or product, in two languages.' },
       features: [
         { ar: 'من ٥ لـ٨ صفحات', en: 'Five to eight pages' },
@@ -138,8 +139,8 @@ export default {
     {
       slug: 'store',
       name: { ar: 'متجر إلكتروني', en: 'Online store' },
-      price: 300,
-      priceLabel: { ar: '٣٠٠ دولار', en: '$300' },
+      price: 450,
+      priceLabel: { ar: '٤٥٠ دولار', en: '$450' },
       line: { ar: 'منتجات وأقسام وصفحة لكل منتج، سلة، وإتمام الطلب على واتساب.', en: 'Products, categories, a page per product, a cart, and WhatsApp checkout.' },
       features: [
         { ar: 'كل اللي في الموقع الكامل', en: 'Everything in the full site' },
@@ -152,8 +153,8 @@ export default {
     {
       slug: 'platform',
       name: { ar: 'منصة كاملة', en: 'Complete platform' },
-      price: 800,
-      priceLabel: { ar: '٨٠٠ دولار', en: '$800' },
+      price: 1200,
+      priceLabel: { ar: '١٢٠٠ دولار', en: '$1,200' },
       line: { ar: 'منصة كورسات أو عضوية، بحسابات ولوحة تحكم وتفعيل بعد الدفع.', en: 'A course or membership platform, with accounts, an admin panel and activation after payment.' },
       features: [
         { ar: 'حسابات ودخول للطلاب', en: 'Student accounts and login' },
@@ -166,8 +167,8 @@ export default {
     {
       slug: 'clinic-booking',
       name: { ar: 'نظام حجز عيادات', en: 'Clinic booking system' },
-      price: 450,
-      priceLabel: { ar: '٤٥٠ دولار', en: '$450' },
+      price: 700,
+      priceLabel: { ar: '٧٠٠ دولار', en: '$700' },
       line: { ar: 'حجز مواعيد أونلاين، تذكير تلقائي للمريض، وملف لكل مريض.', en: 'Online appointment booking, automatic patient reminders, and a file for every patient.' },
       features: [
         { ar: 'حجز مواعيد أونلاين بدل المكالمات', en: 'Online booking instead of phone calls' },
@@ -201,8 +202,8 @@ export default {
   founder: {
     name: { ar: 'د. علاء علي', en: 'Dr Alaa Ali' },
     line: {
-      ar: ' أسّس مَدار، وكل مشروع هنا بيتصمّم ويتبني ويتراجع جوه الاستوديو قبل التسليم.',
-      en: ' Founded Madar. Every project here is designed, built and reviewed in the studio before delivery.',
+      ar: ' أسّس مَدار ستوديو، وكل مشروع هنا بيتصمّم ويتبني ويتراجع جوه الاستوديو قبل التسليم.',
+      en: ' Founded Madar Studio. Every project here is designed, built and reviewed in the studio before delivery.',
     },
   },
   channels: [
@@ -243,13 +244,13 @@ export default {
     { key: 'game', tag: { ar: 'لعبة ويب', en: 'Web game' }, title: { ar: 'سوبر رولينج بولز', en: 'Super Rolling Balls' },
       line: { ar: 'لعبة سباق بمسار مالوش آخر: كرة واحدة، والمسافة هي النتيجة. تسحب صباعك يمين وشمال تهرب من الحواجز، والجولة ٣٠–٦٠ ثانية، ومعاها «تحدى صحابك» بتلينك.', en: 'An endless downhill race: one ball, one thumb to steer, and your score is the distance. A round lasts 30-60 seconds, with a «challenge your friends» share that carries the link.' },
       url: 'https://rolling-balls-demo.pages.dev', shot: 'rolling-balls.png' },
-    { key: 'madar', tag: { ar: 'موقع الاستوديو', en: 'Studio site' }, title: { ar: 'موقع مَدار', en: 'Madar' },
+    { key: 'madar', tag: { ar: 'موقع الاستوديو', en: 'Studio site' }, title: { ar: 'موقع مَدار ستوديو', en: 'Madar Studio' },
       line: { ar: 'موقع الاستوديو نفسه: صفحة واحدة بلغتين، بنفس النظام اللي بنسلّم بيه.', en: 'The studio site itself: one page in two languages, built on the same system we hand over.' },
       url: 'https://dr-alaa-ali.pages.dev', shot: 'personal.png' },
   ],
   footerAbout: {
-    ar: 'مَدار استوديو تقنية: بنبني مواقع ومنصات بلغتين، بطلب على واتساب وتهيئة بحث. الموقع من نماذجنا الجاهزة بيتسلم في ٢٤ ساعة، والمنصات بموعد في العرض. كل مشروع بيتكتب ويتراجع جوه الاستوديو قبل التسليم.',
-    en: 'Madar is a technology studio: bilingual websites and platforms with WhatsApp ordering and search setup. A site from our ready demos is delivered in 24 hours; platforms get a date in the quote. Every project is designed, built and reviewed in the studio before delivery.',
+    ar: 'مَدار ستوديو: بنبني مواقع ومنصات بلغتين، بطلب على واتساب وتهيئة بحث. الموقع من نماذجنا الجاهزة بيتسلم في ٢٤ ساعة، والمنصات بموعد في العرض. كل مشروع بيتكتب ويتراجع جوه الاستوديو قبل التسليم.',
+    en: 'Madar Studio builds bilingual websites and platforms with WhatsApp ordering and search setup. A site from our ready demos is delivered in 24 hours; platforms get a date in the quote. Every project is designed, built and reviewed in the studio before delivery.',
   },
   footerNote: { ar: 'الأسعار والصور في النماذج للعرض، وبتتغير في النسخة النهائية ببياناتك', en: 'Prices and photos in the demos are placeholders and change to your data in the final version' },
 };
